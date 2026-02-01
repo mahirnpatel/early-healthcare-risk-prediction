@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardio Risk Result</title>
+
+  <!-- Tailwind (if you are using it) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Annotation plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@1.4.0/dist/chartjs-plugin-annotation.min.js"></script>
+
+  <!-- Our results JS -->
+  <script defer src="results.js"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen p-8">
+
+  <div class="max-w-2xl mx-auto">
+    <h1 class="text-3xl font-bold mb-6 text-center">Your Cardio Risk Analysis</h1>
+
+    <!-- RISK TEXT PANEL -->
+    <div id="result-panel"
+         class="hidden p-6 bg-white shadow rounded-lg border mb-6">
+      <h2 class="text-xl font-semibold mb-2" id="result-label"></h2>
+      <p id="result-prob" class="text-gray-700"></p>
+
+      <span id="result-badge"
+            class="inline-block mt-3 px-3 py-1 rounded-full text-xs font-semibold">
+      </span>
+    </div>
+
+    <!-- HEALTH SCORE PANEL -->
+    <div id="health-score-panel"
+         class="hidden p-6 bg-white shadow rounded-lg border mb-6">
+      <h3 class="text-lg font-semibold mb-1">Your Health Score</h3>
+      <p class="text-2xl font-bold">
+        <span id="health-score-value"></span>/100
+      </p>
+      <span id="health-score-badge"></span>
+    </div>
+
+    <!-- CHART -->
+    <div id="chart-wrapper" class="hidden bg-white p-6 shadow rounded-lg border">
+      <canvas id="riskChart"></canvas>
+    </div>
+
+    <!-- Back button -->
+    <div class="mt-6 text-center">
+      <a href="index.html"
+         class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-md">
+        Go Back
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>

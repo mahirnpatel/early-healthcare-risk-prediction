@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (keep the folder, ignore the files)
+data/archive.zip
+data/cardio.csv
+
+# Machine Learning models
+backend/cardio_nn_bundle.pkl
+
+# OS specific files
+.DS_Store
+Thumbs.db
